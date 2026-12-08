@@ -15,7 +15,7 @@
     >
       <template #default>
         <div class="flex flex-col gap-5">
-          <p class="text-xl">Pilih Voucher Tokonest</p>
+          <p class="text-xl">Pilih Voucher MiniShop</p>
           <div>
             <div class="bg-[#F8F8F8] p-4 flex gap-3 items-center">
               <span class="text-sm text-black/80">Tambah Voucher</span>
