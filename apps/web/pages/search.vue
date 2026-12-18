@@ -215,8 +215,8 @@ const titleMeta = computed(
 
 useSeoMeta({
   title: titleMeta,
-  ogTitle: () => `${titleMeta.value} | Tokonest`,
-  twitterTitle: () => `${titleMeta.value} | Tokonest`,
+  ogTitle: () => `${titleMeta.value} | MiniShop`,
+  twitterTitle: () => `${titleMeta.value} | MiniShop`,
   description: titleMeta,
   ogDescription: titleMeta,
   twitterDescription: titleMeta,

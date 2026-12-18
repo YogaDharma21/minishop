@@ -1,5 +1,6 @@
 {
     "$schema": "https://json.schemastore.org/package.json",
+    "name": "minishop-backend",
     "private": true,
     "type": "module",
     "scripts": {

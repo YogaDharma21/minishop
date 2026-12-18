@@ -1,6 +1,6 @@
-# Starter Kit
+# MiniShop
 
-A **polyglot monorepo** template for managing multiple independent projects in various languages and frameworks.
+A **polyglot monorepo** for MiniShop, organizing multiple independent projects in various languages and frameworks.
 
 ## Philosophy
 

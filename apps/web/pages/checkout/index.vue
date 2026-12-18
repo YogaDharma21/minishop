@@ -239,7 +239,7 @@
             <template #header>
                 <div class="flex justify-between gap-2">
                     <div class="flex gap-2 items-center font-normal text-lg">
-                        <IconVoucher /> Voucher Tokonest
+                        <IconVoucher /> Voucher MiniShop
                     </div>
                     <UButton
                         :padded="false"
@@ -258,7 +258,7 @@
             <template #default>
                 <div class="flex gap-7 items-center">
                     <div class="flex gap-2 items-center font-normal text-lg">
-                        <IconCoin /> Koin Tokonest
+                        <IconCoin /> Koin MiniShop
                     </div>
                     <p class="font-medium text-sm text-gray-400">
                         {{
